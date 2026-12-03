@@ -1,0 +1,6 @@
+name = "alon-kim-lean"
+version = "0.1.0"
+defaultTargets = ["AlonKim"]
+
+[[lean_lib]]
+name = "AlonKim"
